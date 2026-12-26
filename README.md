@@ -5,11 +5,12 @@ stage's state under a Cloud KMS key, so CI opens it with a short-lived identity 
 
 ```toml
 [dependencies]
-gesta-iac-gcp = "0.1"
+gesta-iac-gcp = "0.2"
 ```
 
 | `gesta-iac-gcp` | `gesta-iac` |
 |---|---|
+| 0.2 | 0.4 |
 | 0.1 | 0.3 |
 
 ## Seal a stage with a Cloud KMS key
