@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0](https://github.com/gesta-rs/gesta-iac-gcp/compare/v0.1.0...v0.2.0) - 2026-12-26
+
+### Other
+
+- Lock gesta-iac 0.4.0 from crates.io
+- Use gesta-iac 0.4 for gcp
+
 ## [0.1.0](https://github.com/gesta-rs/gesta-iac-gcp/releases/tag/v0.1.0) - 2026-12-25
 
 First release, for `gesta-iac` 0.3.
